@@ -1,3 +1,5 @@
+using System.IO;
+using Volo.Abp.VirtualFileSystem;
 using Microsoft.Extensions.DependencyInjection;
 using Volo.Abp.AuditLogging.MongoDB;
 using Volo.Abp.BackgroundJobs.MongoDB;
