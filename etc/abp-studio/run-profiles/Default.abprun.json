@@ -1,0 +1,28 @@
+﻿{
+  "applications": {
+    "AbpPathReferenceExamples.HttpApi.Host": {
+      "type": "dotnet-project",
+      "launchUrl": "https://localhost:44363",
+      "path": "../../../src/AbpPathReferenceExamples.HttpApi.Host/AbpPathReferenceExamples.HttpApi.Host.csproj",
+      "kubernetesService": ".*-httpapihost$",
+      "healthCheckEndpoint": "/health-status",
+      "healthUiEndpoint": "/health-ui",
+      "execution": {
+        "order": 4
+      }
+    },
+    "AbpPathReferenceExamples.Angular": {
+      "type": "cli",
+      "workingDirectory": "../../../angular",
+      "startCommand": "./start.ps1",
+      "launchUrl": "http://localhost:4200",
+      "kubernetesService": ".*-angular$",
+      "execution": {
+        "order": 2
+      }    
+    }
+  },
+  "containers": {
+    "serviceName": "AbpPathReferenceExamples-Containers",
+  }
+}

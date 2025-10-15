@@ -1,0 +1,87 @@
+{
+  "template": "app",
+  "imports": {
+    "Volo.Abp.LeptonXLiteTheme": {
+      "version": "4.3.5",
+      "isInstalled": true
+    },
+    "Volo.Abp.Account": {
+      "version": "9.3.5",
+      "isInstalled": true,
+      "creationTime": "10/15/2025 10:57:27 +00:00"
+    },
+    "Volo.Abp.OpenIddict": {
+      "version": "9.3.5",
+      "isInstalled": true,
+      "creationTime": "10/15/2025 10:57:27 +00:00"
+    },
+    "Volo.Abp.Identity": {
+      "version": "9.3.5",
+      "isInstalled": true,
+      "creationTime": "10/15/2025 10:57:27 +00:00"
+    },
+    "Volo.Abp.TenantManagement": {
+      "version": "9.3.5",
+      "isInstalled": true,
+      "creationTime": "10/15/2025 10:57:27 +00:00"
+    },
+    "Volo.Abp.SettingManagement": {
+      "version": "9.3.5",
+      "isInstalled": true,
+      "creationTime": "10/15/2025 10:57:27 +00:00"
+    },
+    "Volo.Abp.PermissionManagement": {
+      "version": "9.3.5",
+      "isInstalled": true,
+      "creationTime": "10/15/2025 10:57:27 +00:00"
+    },
+    "Volo.Abp.FeatureManagement": {
+      "version": "9.3.5",
+      "isInstalled": true,
+      "creationTime": "10/15/2025 10:57:27 +00:00"
+    }
+  },
+  "folders": {
+    "items": {
+      "src": {}
+    }
+  },
+  "packages": {
+    "AbpPathReferenceExamples.Application": {
+      "path": "src/AbpPathReferenceExamples.Application/AbpPathReferenceExamples.Application.abppkg",
+      "folder": "src"
+    },
+    "AbpPathReferenceExamples.MongoDB": {
+      "path": "src/AbpPathReferenceExamples.MongoDB/AbpPathReferenceExamples.MongoDB.abppkg",
+      "folder": "src"
+    },
+    "AbpPathReferenceExamples.Domain.Shared": {
+      "path": "src/AbpPathReferenceExamples.Domain.Shared/AbpPathReferenceExamples.Domain.Shared.abppkg",
+      "folder": "src"
+    },
+    "AbpPathReferenceExamples.Application.Contracts": {
+      "path": "src/AbpPathReferenceExamples.Application.Contracts/AbpPathReferenceExamples.Application.Contracts.abppkg",
+      "folder": "src"
+    },
+    "AbpPathReferenceExamples.HttpApi": {
+      "path": "src/AbpPathReferenceExamples.HttpApi/AbpPathReferenceExamples.HttpApi.abppkg",
+      "folder": "src"
+    },
+    "AbpPathReferenceExamples.HttpApi.Client": {
+      "path": "src/AbpPathReferenceExamples.HttpApi.Client/AbpPathReferenceExamples.HttpApi.Client.abppkg",
+      "folder": "src"
+    },
+    "AbpPathReferenceExamples.DbMigrator": {
+      "path": "src/AbpPathReferenceExamples.DbMigrator/AbpPathReferenceExamples.DbMigrator.abppkg",
+      "folder": "src"
+    },
+    "AbpPathReferenceExamples.HttpApi.Host": {
+      "path": "src/AbpPathReferenceExamples.HttpApi.Host/AbpPathReferenceExamples.HttpApi.Host.abppkg",
+      "folder": "src"
+    },
+    "AbpPathReferenceExamples.Domain": {
+      "path": "src/AbpPathReferenceExamples.Domain/AbpPathReferenceExamples.Domain.abppkg",
+      "folder": "src"
+    }
+  }
+}
