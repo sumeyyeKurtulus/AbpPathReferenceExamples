@@ -14,6 +14,15 @@
     "module": "es2020",
     "lib": ["es2018", "dom"],
     "paths": {
+      "@abp/ng.identity": [
+        "../modules/Volo.Abp.Identity/angular/projects/identity/src/public-api.ts"
+      ],
+      "@abp/ng.identity/config": [
+        "../modules/Volo.Abp.Identity/angular/projects/identity/config/src/public-api.ts"
+      ],
+      "@abp/ng.identity/proxy": [
+        "../modules/Volo.Abp.Identity/angular/projects/identity/proxy/src/public-api.ts"
+      ]
     },
     "useDefineForClassFields": false
   },

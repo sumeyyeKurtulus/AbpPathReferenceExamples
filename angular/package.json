@@ -8,7 +8,9 @@
     "build:prod": "ng build --configuration production",
     "watch": "ng build --watch --configuration development",
     "test": "ng test",
-    "lint": "ng lint"
+    "lint": "ng lint",
+    "symlinks:setup": "cd scripts && pwsh ./setup-symlinks.ps1",
+    "symlinks:remove": "cd scripts && pwsh ./remove-symlinks.ps1"
   },
   "private": true,
   "dependencies": {
