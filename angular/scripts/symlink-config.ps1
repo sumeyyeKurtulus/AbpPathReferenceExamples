@@ -14,7 +14,7 @@ $script:PackagesToSymlink = @(
     "@swimlane",
     "@ngx-validate",
     "@ng-bootstrap",
-    "rxjs",
+    "rxjs"
 )
 
 # Helper function to get package directories

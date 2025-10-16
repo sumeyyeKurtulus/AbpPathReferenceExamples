@@ -23,4 +23,21 @@ export const APP_ROUTES: Routes = [
     path: 'setting-management',
     loadChildren: () => import('@abp/ng.setting-management').then(c => c.createRoutes()),
   },
+  {
+    path: 'my-package',
+    loadComponent: () => import('@my-package').then(c => c.MyPackage),
+  },
+  {
+    path: 'my-second-package',
+    loadComponent: () => import('@my-second-package').then(c => c.MySecondPackage),
+    children: [
+      {
+        path: 'my-first-component',
+        loadComponent: () =>
+          import('@my-second-package/components/my-first-component/my-first-component').then(
+            c => c.MyFirstComponent
+          ),
+      },
+    ],
+  },
 ];

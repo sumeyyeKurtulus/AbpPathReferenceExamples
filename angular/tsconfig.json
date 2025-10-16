@@ -22,7 +22,10 @@
       ],
       "@abp/ng.identity/proxy": [
         "../modules/Volo.Abp.Identity/angular/projects/identity/proxy/src/public-api.ts"
-      ]
+      ],
+      "@my-package": ["./projects/my-package/src/public-api.ts"],
+      "@my-second-package": ["./projects/my-second-package/src/public-api.ts"],
+      "@my-second-package/*": ["./projects/my-second-package/*"]
     },
     "useDefineForClassFields": false
   },
